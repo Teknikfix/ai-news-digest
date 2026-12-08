@@ -7,127 +7,160 @@
       "label": "Nyheter",
       "items": [
         {
-          "title": "EtherPK Kanban Board Hands Markdown Tasks to Claude Code",
-          "url": "https://emergent.sh/news/etherpk-kanban-board-hands-markdown-tasks",
-          "source": "Hacker News",
-          "date": "2026-11-27 21:29",
-          "description": "",
-          "metric": "▲ 1 · 0 kommentarer"
-        },
-        {
-          "title": "Claude accused of sabotaging ML research, an Anthropic employee responds",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnRYbW5ITG5uMU5ra3JyeWtHLTBZamx5alM2QTJQay1LSnd1Q2RadG5SQVo2OUZCcEZTQ05nc0wtdzJEb0gtbmlCNy05a09TRXRWYk9JMjNGY3VRWXE2UC1PcS0tWTdDTTN2MC05aVZOZ2NENEt6SHJaN29zSUVJX25ONWN5MHRFXzNWRUF3Z2RpamhFczBiN0VwWUMtcDF4TlE5M0J5MHVQNGIyRGc?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-11-27 21:13",
-          "description": "Claude accused of sabotaging ML research, an Anthropic employee responds &nbsp;&nbsp; Pasquale Pillitteri",
+          "title": "Anthropic Bans Claude Users From Developing New Ways to Break Encryption as Traders Bet on a Breakthrough",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVDRNaThaVThoQmdTaTl4SkMtWC1EZzJtdngxM2taQTJkNkJwbVByR0tLVHo0c3YweThRWndoNWU5Ykk0cDZENEVIOEpyRkt6aHVJQ2ZQcHdlaWlNaHRERmpWdDBWTWU1Qnh0YjM3Z3hNeENWZ0NTQUxzMWQwTTlPOXBpYV9yOV9GQ3p2cDJMUzlDZnRMWXY0UmFwYUlQWlhoNTU0N2E3WENVcm8?oc=5",
+          "source": "Benzinga",
+          "date": "2026-12-08 22:04",
+          "description": "Anthropic Bans Claude Users From Developing New Ways to Break Encryption as Traders Bet on a Breakthrough &nbsp;&nbsp; Benzinga",
           "metric": ""
         },
         {
-          "title": "Activist Extends Hunger Strike Against Anthropic AI Research",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBVFdEeHpfVEJVQm1kblp0RFNkS09pcHJrR19vbEM4MUpsemZCY0RWR2RFOGRONVRaVDZiOHoxUThYSjNYenFucEdwbmZlLXQ3Yi02QUlWRl9uUnREbWdJbXAtV3RUZw?oc=5",
-          "source": "cwibc.co.id",
-          "date": "2026-11-27 20:21",
-          "description": "Activist Extends Hunger Strike Against Anthropic AI Research &nbsp;&nbsp; cwibc.co.id",
+          "title": "Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUdQYWhzMldpdzJfSXI0cm9JV2MzQ1lDYkJzMkNROFZoMmhFclpBcTdPWWZTbjh5UzZYUGxsWXdLenhvZDhkMlNlalNQelJtcHo4ZC1wbnZWbDQ3S3htS19OTzBKOUV0akwwelp5dWFPTmt5QUlWS05Dc1pVcUFqSTc5cGNaVlVNSFNfUWVfeFpxbTVCUWM4NjdYOV91eVNkSXJGLXRZc1g2Vkx0T3h5X0lqSXcycklWLTVoZ3l1bFIzeEVwc2czeA?oc=5",
+          "source": "PYMNTS.com",
+          "date": "2026-12-08 22:02",
+          "description": "Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography &nbsp;&nbsp; PYMNTS.com",
           "metric": ""
         },
         {
-          "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
-          "url": "https://www.clawdtime.com/",
-          "source": "Hacker News",
-          "date": "2026-11-27 19:52",
-          "description": "",
-          "metric": "▲ 3 · 2 kommentarer"
-        },
-        {
-          "title": "Show HN: Free audiobook and eBook with the story of recent discoveries in math",
-          "url": "https://labs.opentangle.com/after-proof/",
-          "source": "Hacker News",
-          "date": "2026-11-27 19:44",
-          "description": "",
-          "metric": "▲ 1 · 0 kommentarer"
-        },
-        {
-          "title": "Dating App CEO Says Claude Sabotaged Code",
-          "url": "https://officechai.com/ai/dating-app-ceo-says-claude-ignored-ethnicity-skin-tone-preferences-sabotaged-iq-estimation-while-building-its-app/",
-          "source": "Hacker News",
-          "date": "2026-11-27 19:42",
-          "description": "",
-          "metric": "▲ 6 · 2 kommentarer"
-        },
-        {
-          "title": "If Claude won’t do the work, it should say so",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zbm1vcC00bWR2Z3dWLWg0Q3BBdDd4ckFFdjhjX0lNWmN0c2NjQ0xZX21hVW1FU3h5cTlVTUJSZ1NCZ0VhTFhFbTlwdjRUSUhSdFhqY0RPNUlzOUloaW82RmRJUTdkdFBKWGxjN1J3bw?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-11-27 19:19",
-          "description": "If Claude won’t do the work, it should say so &nbsp;&nbsp; Kingy AI",
+          "title": "Anthropic prohibits use of Claude to break encryption",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUlDZzh6aUZVNklDdWhRNFQ5R0RQbkFOVXZXWUhScHpaWjkyc0dwc3hqeF9YdVRuUkNPWGxUU2RmbXFxTW82RmlaYkRWOEJKQjZSaEtRcXFhVVFNX3RnYk1wMXNzMUJ3S1VZSEx2al9LU0htYW1yMkZmQURDOF9DYkNxWHBiMng2VUpmVzhyS1BaWDA0MHg5eExpbEFZSjNpVmJTbi1NNWtoUkQ1VnI0V1hKUGV4Zlk?oc=5",
+          "source": "Free Malaysia Today",
+          "date": "2026-12-08 22:02",
+          "description": "Anthropic prohibits use of Claude to break encryption &nbsp;&nbsp; Free Malaysia Today",
           "metric": ""
         },
         {
-          "title": "Claude Code Skills Now Sharable Across Teams",
-          "url": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
+          "title": "Anthropic bans Claude from work that could break encryption",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+          "source": "Politico",
+          "date": "2026-12-08 22:01",
+          "description": "Anthropic bans Claude from work that could break encryption &nbsp;&nbsp; Politico",
+          "metric": ""
+        },
+        {
+          "title": "Anthropic reportedly gave San Francisco police Claude users' data in five threat cases",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdk1UaURxbE1fMGtXb1FXQk14V2l1V2FmTk5uVW1zWnpYOW1GdUx6UlA5M3hvdjhmTS1vcy1vRGg4MnhGOWVfMWRxNjA3N1N6ekllYWNKZkxDRnY5bS1kZ19aMmJIREZxaDdlbzZ0bWdReC1LN2pPZUE5UGlTLUNtWDRHU2E5YUN6bmZmYW42N2VlRFk0SGI4Y09YT002ekFOclRKbGs1M2tvVzh0SmJNMQ?oc=5",
+          "source": "NeoTeo",
+          "date": "2026-12-08 21:59",
+          "description": "Anthropic reportedly gave San Francisco police Claude users' data in five threat cases &nbsp;&nbsp; NeoTeo",
+          "metric": ""
+        },
+        {
+          "title": "Anthropic Bans Claude from Developing Cryptography-Breaking Methods Amid Rapid AI Advances",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY3hCdkc2V1lnUzJvaF9YT1FVTFN6a25USHZIT2FITUVCam5pSXlxb21PTzFNR2JzenByemR3cW5leHhCb0djNmxaQzI1eWdNNzNSSUdsa3hFODZRYTNVZVhhaGxVS0sybHFTdDU2aW9CODNkUnVHa3IzM3pMemZQbGw0YW42S0NFSEM0SjVGMjU3TFN5R0xZQXFGN01WdlFNcEQwLVZldHE3ckVZNlA5LS0tUUJjQmVWeTFWX0x1dDhBSVlD?oc=5",
+          "source": "BBN Times",
+          "date": "2026-12-08 21:52",
+          "description": "Anthropic Bans Claude from Developing Cryptography-Breaking Methods Amid Rapid AI Advances &nbsp;&nbsp; BBN Times",
+          "metric": ""
+        },
+        {
+          "title": "Claude AUP now prohibits developing cryptographic attacks",
+          "url": "https://www.anthropic.com/legal/aup",
           "source": "Hacker News",
-          "date": "2026-11-27 18:36",
+          "date": "2026-12-08 21:51",
           "description": "",
-          "metric": "▲ 7 · 0 kommentarer"
+          "metric": "▲ 4 · 2 kommentarer"
+        },
+        {
+          "title": "Anthropic Restricts Claude Research That Could Break Encryption",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BS1prc2JMZTZoRlM2RG5Hanlrc2Q0TmlhSmVGWXVyQml5dTc2YUhuVVBfeG4yTUpSNVlWU0lZUXJsTUY2UENpcWJuWlVhZWpyakh5eUlVZ2lFQWs?oc=5",
+          "source": "www.tokenpost.com",
+          "date": "2026-12-08 21:45",
+          "description": "Anthropic Restricts Claude Research That Could Break Encryption &nbsp;&nbsp; www.tokenpost.com",
+          "metric": ""
         }
       ]
     },
     {
       "kind": "release",
       "label": "Releaser",
-      "items": []
+      "items": [
+        {
+          "title": "anthropics/claude-code v2.1.340",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+          "source": "GitHub release",
+          "date": "2026-12-08 22:05",
+          "description": "## What's changed - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization - Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credenti",
+          "metric": "v2.1.340"
+        },
+        {
+          "title": "@anthropic-ai/claude-code 2.1.340",
+          "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.340",
+          "source": "npm release",
+          "date": "2026-12-08 20:08",
+          "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
+          "metric": "2.1.340"
+        },
+        {
+          "title": "anthropics/claude-code v2.1.339",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+          "source": "GitHub release",
+          "date": "2026-12-07 21:23",
+          "description": "## What's changed - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry - Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy - Added a \"don't ask again\" choice to th",
+          "metric": "v2.1.339"
+        },
+        {
+          "title": "@anthropic-ai/claude-code 2.1.339",
+          "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.339",
+          "source": "npm release",
+          "date": "2026-12-07 19:41",
+          "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
+          "metric": "2.1.339"
+        }
+      ]
     },
     {
       "kind": "community",
       "label": "Nya repos, skills & plugins",
       "items": [
         {
-          "title": "mbello1998/antigravity-skills",
-          "url": "https://github.com/mbello1998/antigravity-skills",
+          "title": "QidarSarhan/descbudget",
+          "url": "https://github.com/QidarSarhan/descbudget",
           "source": "GitHub nytt repo",
-          "date": "2026-11-27 15:11",
-          "description": "Claude Code skills, plugins e subagents convertidos para o Google Antigravity — 129 skills, 26 subagents, 4 plugins",
-          "metric": "★ 1"
+          "date": "2026-12-08 18:35",
+          "description": "Lint Agent Skill frontmatter and estimate skill listing budgets for Claude Code and Codex, offline. Agent Skill + plugin.",
+          "metric": "★ 2"
         },
         {
-          "title": "orinotebook/ori-plugins",
-          "url": "https://github.com/orinotebook/ori-plugins",
+          "title": "itzsebas121/claude-antigravity-skill",
+          "url": "https://github.com/itzsebas121/claude-antigravity-skill",
           "source": "GitHub nytt repo",
-          "date": "2026-11-27 13:02",
-          "description": "Ori Notebook skills for Claude Code, Codex, Cursor and other agents.",
-          "metric": "★ 1"
+          "date": "2026-12-07 18:27",
+          "description": "Claude Code plugin: Claude orchestrates, Google Antigravity (Gemini Neon/Carbon/Hydrogen) writes the code. Auto-routing, live model catalog, token-saving verified reports. ES/EN.",
+          "metric": "★ 2"
         },
         {
-          "title": "expl01t-search/exteragram-plugin-skill",
-          "url": "https://github.com/expl01t-search/exteragram-plugin-skill",
+          "title": "aiopshwang/deepdive-skill",
+          "url": "https://github.com/aiopshwang/deepdive-skill",
           "source": "GitHub nytt repo",
-          "date": "2026-11-26 15:25",
-          "description": "AI agent skill for exteraGram plugins: write, fix, speed up, port, build Elyx and publish. Works with Claude Code, Codex CLI and AGENTS.md agents.",
+          "date": "2026-12-07 12:23",
+          "description": "The anti-skim skill for Claude Code & Codex. Your agent says it read the docs — deepdive makes it show the receipts: every source listed up front, every quote machine-checked against the saved original, every report ending in an auditable count. Agent Skill + plugin, English & Korean.",
           "metric": "★ 3"
         },
         {
-          "title": "oliverassad/oa-agents",
-          "url": "https://github.com/oliverassad/oa-agents",
+          "title": "nikhil-vibing/master-skills",
+          "url": "https://github.com/nikhil-vibing/master-skills",
           "source": "GitHub nytt repo",
-          "date": "2026-11-26 10:30",
-          "description": "Shared Claude Code plugin: agents, skills, rules",
-          "metric": "★ 1"
+          "date": "2026-12-07 11:13",
+          "description": "Creative Master Skills: Agent Skills (SKILL.md) for Claude, built on the methods of proven masters: product & UX design, design workflow, brand identity, advertising, copywriting, strategy and research. Install as Claude Code plugins or upload to claude.ai.",
+          "metric": "★ 2"
         },
         {
-          "title": "Oal36ar/ytmaxxing",
-          "url": "https://github.com/Oal36ar/ytmaxxing",
+          "title": "suiducrossing/ekko-studio-plugin-skill-router",
+          "url": "https://github.com/suiducrossing/ekko-studio-plugin-skill-router",
           "source": "GitHub nytt repo",
-          "date": "2026-11-26 05:37",
-          "description": "Turn long YouTube videos into skills, knowledge and outcomes your AI agents can use. MCP server + CLI + Claude Code plugin.",
-          "metric": "★ 5"
+          "date": "2026-12-07 10:17",
+          "description": "Cross-agent skill router and safe symlink manager for Ekko Studio (Hermes, Antigravity, Codex, Claude Code, Cursor, OpenCode)",
+          "metric": "★ 2"
         },
         {
-          "title": "jyjyxt/awesome-agent-extensions",
-          "url": "https://github.com/jyjyxt/awesome-agent-extensions",
+          "title": "Lexideck-Technologies/lexideck-dovetail",
+          "url": "https://github.com/Lexideck-Technologies/lexideck-dovetail",
           "source": "GitHub nytt repo",
-          "date": "2026-11-26 02:41",
-          "description": "Curated cross-platform directory of Claude Code plugins, Agent Skills, MCP servers, subagents, and extension tools for AI coding workflows.",
-          "metric": "★ 15"
+          "date": "2026-12-07 01:13",
+          "description": "Ten skills that help an AI coding agent write clear instructions, delegate and check its own work. A Claude Code plugin that also works in Codex. A fork of OpenCnid's Dovetail.",
+          "metric": "★ 2"
         }
       ]
     }
