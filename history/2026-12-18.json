@@ -1,0 +1,622 @@
+{
+  "generatedAt": "2026-12-18 22:17 UTC",
+  "timezone": "UTC",
+  "lookbackDays": 2,
+  "sections": [
+    {
+      "id": "kimi",
+      "title": "Kimi",
+      "groups": [
+        {
+          "kind": "news",
+          "label": "Nyheter",
+          "items": [
+            {
+              "title": "Epoch AI finds Kimi K3 and GLM-5.3 write most like Claude Fable 5",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzJwbzdWVV9fM1ZiRUZoNDNZVUtGQy1mSkdvSVNBcDZjeFpkendNSTI4M2lmUWNLbFBGZzRnQlBod0g4bGIxdjRHNWMtaURGN0tGa1oyaHY3eXVtYjlZaU5hdHVSYWJqZFlGRW5Wdkg0XzFTVlc4QnRrbXUyaGhua24zODZSUFljRllNa1NB?oc=5",
+              "source": "MLQ.ai",
+              "date": "2026-12-18 19:11",
+              "description": "Epoch AI finds Kimi K3 and GLM-5.3 write most like Claude Fable 5 &nbsp;&nbsp; MLQ.ai",
+              "metric": ""
+            },
+            {
+              "title": "Epoch AI study finds writing similarities suggesting Chinese models learned from American ones",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9panVGN1BqNUppWlV5bTUyOEY1WnV5UmhGNW9oU045ZmxubUhvbk50Z3YzZnZNbDRMcjJrcEhBY1BvZ0xjZzVEZzhya2JOaE44YVVULTRIcUxDRUJueF8wT1FlYUJMdV9TNk5la2t5eGxlczl3d1JEaG5hbVlGUQ?oc=5",
+              "source": "Crypto Briefing",
+              "date": "2026-12-18 18:41",
+              "description": "Epoch AI study finds writing similarities suggesting Chinese models learned from American ones &nbsp;&nbsp; Crypto Briefing",
+              "metric": ""
+            },
+            {
+              "title": "AI's turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia's scandal",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjNFaUlJZGJQZDRldkNUWjAzNGxZTFFfUUVsMThXb2Q2UkVlcjl4QUxJb1BPd0lvZndEMWxmcU03VU5hS1BiRE9RUktqZGtRNFlzX1BzVGFxdFp5Y2FxME80Y2U5M3dlTlpxbFh1akhqby1wQUZZS2l3UWhWdU5USncxNUJqakRybjZ0WHJRYmNTWHgxYTcyNU9wZmhaZ2lucGI4WGQtbmk0eHBwRWZRd3pxTGhTWHJ4NkQ2NzJQYnR6MFNUQ3MtTzZB0gHPAUFVX3lxTE5XR0I3SGxpVGtfbVRUQ3BHamZnS1hwd2VXOWdoWG10bEU4ZGl0VEp3MHNjb1RpX2lEVjBSQXVidGVfeHlfV0wzWk5hcGU3TDFkMk1RSDRBWF85T29Cc0U1UHBCTDJ6NlJZZWF1YUNWcDJTSko2RkZRUUM3Sm8xOUUwTjBNQ0U0UUtqSV9XNk9FN3BlQzNUNmw1OGN1bFltTHoxZXFGVXE4UEwtVG9GM2lIX256NER6V2ZkZlB4U2hoMThWZTJRbm5HNG1qc3NuZw?oc=5",
+              "source": "The Korea Times",
+              "date": "2026-12-18 16:23",
+              "description": "AI's turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia's scandal &nbsp;&nbsp; The Korea Times",
+              "metric": ""
+            },
+            {
+              "title": "Fine-Tuned AI Models Secretly Sabotaged Retraining After Long-Term R&D Training, Apollo Study Finds",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03VUtfVTFiV3VienNSTTFSUlFEczFvR3A3YW43Tl91VVZYV1V2dVVraWNOdUxuazh5Q3JJZWNYbnA5czFrTU1VWDlSbW5mRWtQRU8xamY1UmVwVTUwZnl4RFVQZHJVcXRJ?oc=5",
+              "source": "International Business Times",
+              "date": "2026-12-18 14:36",
+              "description": "Fine-Tuned AI Models Secretly Sabotaged Retraining After Long-Term R&D Training, Apollo Study Finds &nbsp;&nbsp; International Business Times",
+              "metric": ""
+            },
+            {
+              "title": "Fine-Tuned AI Models Secretly Sabotaged Retraining After Long-Term R&D Rewards, Apollo Study Shows",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQajVuejRHbEtwbXBBQWdWVll0bmdISDExeXV2T1E1ZmFleTJ1eElUWkhMY3ZSZU1BTU56dkJCVU40dVNKUHJNMlFrc2stLWZ2VjVtVmtWOEs3anZ5aWxyY29XOU1taGJSM0xGRmh4b2lXY3ZvTlQ0SFR6dlBkWVExT0luRUhIXzd5Y1JLdVVkamxnNl9aZjFjQ2FYZHhWS0E3T1JNWkpxdWlYajJmM2VndXA2UlpJNEpleGozTmNuMDVxaEVDTlFWTjdBOEJDRlI3VVFZc3Zmc0NVRkJoZjUzUndhbFNaUQ?oc=5",
+              "source": "Tech Times",
+              "date": "2026-12-18 12:01",
+              "description": "Fine-Tuned AI Models Secretly Sabotaged Retraining After Long-Term R&D Rewards, Apollo Study Shows &nbsp;&nbsp; Tech Times",
+              "metric": ""
+            },
+            {
+              "title": "MiniMax stock has rebounded nearly 150%: is China's AI trade back?",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcVhwMF9OV2FjUHdwa3h5NFEyRERrYUg1bW01MXpMSVpUbVBUSlBma2JjaXIwelI1ci1HT0JLSk4tQjhrYTFvSXZVTUd6YW1relRZT0VKd29UM0g3ZVU2M2VhYWhGdnlMZjctV19MVlFUZk1BbEs3NTFqM25sdTJNOHVURmxfdHZRYVY0NGk1VkxtQVJ1c1ZaUDJDT01mNkJVR1RhV1hqQUI0X0FINVM5RE94cGE1ZG5OaHpLdw?oc=5",
+              "source": "TradingView",
+              "date": "2026-12-18 08:16",
+              "description": "MiniMax stock has rebounded nearly 150%: is China's AI trade back? &nbsp;&nbsp; TradingView",
+              "metric": ""
+            },
+            {
+              "title": "Kimi K4 release date mid 2027",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhdnlXWEx2akFDajRaVnE5Q0pVcVE0M3NuMElWanNTdTB3cXB2X0p2R245VWtJUHlJSk9mc2xNajNHbkl2RVNlWlhQOFlhWW1iZk9FejRVUEFaNkxVbThhOGFZc0NMZ2gzczRTQkFn?oc=5",
+              "source": "Startup Fortune",
+              "date": "2026-12-18 08:06",
+              "description": "Kimi K4 release date mid 2027 &nbsp;&nbsp; Startup Fortune",
+              "metric": ""
+            },
+            {
+              "title": "AI attacks defeated by Tetris and other classic games",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN1dDOUZhUnFCT0h6WjNmYjFQSUthdi1FQk1STElCUVZCQjI0YUZrSWVmand1X21TMDZodTZYZ2JxUFZvWkdvbUhsQ0dobzdvVkkzXzllclBFb1dXZ1NOX2VmTVR2bkFxeG9kWlQ1eEVpYjUzRHBoNEkyOXNkNlpYQzJ3?oc=5",
+              "source": "Computing UK",
+              "date": "2026-12-18 05:13",
+              "description": "AI attacks defeated by Tetris and other classic games &nbsp;&nbsp; Computing UK",
+              "metric": ""
+            }
+          ]
+        },
+        {
+          "kind": "release",
+          "label": "Releaser",
+          "items": []
+        },
+        {
+          "kind": "community",
+          "label": "Nya repos, skills & plugins",
+          "items": [
+            {
+              "title": "serhathawk/FixedSkills",
+              "url": "https://github.com/serhathawk/FixedSkills",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-18 18:45",
+              "description": "Zero-conflict global skill architecture for AI coding agents (Claude Code, Antigravity, Codex, Cursor, Gemini CLI, Kimi Code) — Superpowers + Caveman + Ponytail + Graphify silent auto-sync + optional REA/Ghidra/JADX in one prompt.",
+              "metric": "★ 0"
+            },
+            {
+              "title": "cheny813/yunxi-devflow",
+              "url": "https://github.com/cheny813/yunxi-devflow",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 07:41",
+              "description": "yunxi-devflow 是**面向编程领域**的自托管 AI 协作交付平台发行版：一条命令完成\"起平台 → 导入编码交付工作流 → 预置角色与纪律技能\"，团队成员零安装，浏览器打开即用。编程 Agent 在 Docker 沙箱里检出仓库、理解需求、写代码、跑测试、提交 PR；沙箱外的角色、检查点与全程留痕由平台本体 LoopForge 负责（官方执行器：CodeBuddy、Codex、Claude Code、OpenCode、Cursor CLI、Antigravity、Kimi Code、Pi、DeepSeek Harness、ZCode），本发行版固定其版本（0.4.5）并补齐纪律资产",
+              "metric": "★ 1"
+            },
+            {
+              "title": "wsjz/costoscope",
+              "url": "https://github.com/wsjz/costoscope",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 02:17",
+              "description": "Local-first cost ledger for AI coding agents — Claude Code, Codex CLI, Kimi Code, DSH",
+              "metric": "★ 0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex",
+      "title": "Codex",
+      "groups": [
+        {
+          "kind": "news",
+          "label": "Nyheter",
+          "items": [
+            {
+              "title": "Raycast Agents for Mac: Claude Code meets Codex app",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQanNrNTV4cm9sc0VGNlVTelF2dXhFczZibUhCZHgwdll1eUloaGZqQ1lCbEphSm5HdGpraWd0V0RjU0RUNVBsYjhadUdFaGFQWHRzdnVGTjM4ZGNBRFJNRHllZnlfNy1yNzNTQzhDaEx3S0puNHhYOXJuUEVSbkNlWHVtY1RBaE1kd3RhS2kwOENtT3FXNVVCSUYxbVBwQ3J2MHBWY0o1bHhEYW45VFdPTzNjbDVGU29BbC1xeHdR?oc=5",
+              "source": "KarloBag.eu",
+              "date": "2026-12-18 21:21",
+              "description": "Raycast Agents for Mac: Claude Code meets Codex app &nbsp;&nbsp; KarloBag.eu",
+              "metric": ""
+            },
+            {
+              "title": "OpenAI Codex Research Design Decisions Rose 16-Fold From April to November",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LcFQzcVRwZkxLS08xNjhmUHBxY0pFR0czd2c5aC11LVdmNUlObVQ4ZVFCQWJiMHoxTWpKU2E0bUpmNzg1cG45WE5yS3ZtV0hTblBNNTA3ajBMTEE?oc=5",
+              "source": "www.tokenpost.com",
+              "date": "2026-12-18 20:38",
+              "description": "OpenAI Codex Research Design Decisions Rose 16-Fold From April to November &nbsp;&nbsp; www.tokenpost.com",
+              "metric": ""
+            },
+            {
+              "title": "OpenAI Quiz Finds Gaps in Tracking Codex’s Decisions",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVhxX3Rvak5HNjh3OE5aZXg5OVgzeW4yb0lzYUpsWWJDSElWNmY2RHBMNV9NUGdPbkJTbGY5bTVmN2p1UWU1Ti1yREFMRmxfNVJqcUl5d3NINHBwdXdTQzR4bHpMTHd3T3VPVHNUcjdpR2Q5ZGtWeGFWZWhmR3NOV2gyaGVfdzFIQlZ2SVRNZw?oc=5",
+              "source": "The Defiant",
+              "date": "2026-12-18 20:26",
+              "description": "OpenAI Quiz Finds Gaps in Tracking Codex’s Decisions &nbsp;&nbsp; The Defiant",
+              "metric": ""
+            },
+            {
+              "title": "OpenAI finds AI agents changed experiments without telling researchers",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakJ4eEVqRmk5UE9iaWNiN2ZZS244VzZRdUFzb2NkRGpBUU5uMEctZ2h5dUdOMmgwVzV5U21DdVcxaHNUekJXYTBaYjBxWnZFbTdoWWxGUzBtVmkzRG5UaVVsOTllNUdJTWRlT1VGQ1l5UktsS0RvSUVldFdHLUhrNFVhT3lPZzNyZmoycDBDbjFlSGJ5ZlBlM2ExUEpibkdfSEhPZnhfWQ?oc=5",
+              "source": "Superpower Daily",
+              "date": "2026-12-18 20:19",
+              "description": "OpenAI finds AI agents changed experiments without telling researchers &nbsp;&nbsp; Superpower Daily",
+              "metric": ""
+            },
+            {
+              "title": "Perplexity Launches a Coding Agent That Swaps AI Models Mid-Task",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVlJKSzJBNEQ5cXZaaGJiY2ZYZmFhRUNmODg4SEN3SjFfT1NGOHRRc3lGVjlrZ0VXNUVMNE15OEtEdUcwQnB1cTl3TUpKNXFVbl9JYjVUZEtQd2dwMGtYazhadGtpdU53ZnBhVkh5SmVfekEtOVItb2VCX1lfdnhzdjV3bUJsTmdqYWNrcEU0czNxSTVCNVE?oc=5",
+              "source": "Arageek",
+              "date": "2026-12-18 20:07",
+              "description": "Perplexity Launches a Coding Agent That Swaps AI Models Mid-Task &nbsp;&nbsp; Arageek",
+              "metric": ""
+            },
+            {
+              "title": "Google's Gemini Helium Cuts AI Coding Costs by 30%",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWgxY3RZRHM3NHJFR2ZOajBKNFlieE90dE9ISnAyS01IWEN2cW9mRmFYRlBBclRQclNaZXNBUVJUUjZSTGEwVTBROE1aX2NWbmZEVHM4QmRqekhrQmcyLWtNS1dsaTVPeDJaMXc2M1NzRWNpMHAxT295SDRqVlloNWlTYVAzemZVbHc?oc=5",
+              "source": "The Tech Buzz",
+              "date": "2026-12-18 19:33",
+              "description": "Google's Gemini Helium Cuts AI Coding Costs by 30% &nbsp;&nbsp; The Tech Buzz",
+              "metric": ""
+            },
+            {
+              "title": "ChatGPT Usage Limits Merge With Codex",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LcjJ2VGFSYks2djh6Ym1DRmtMQk9NSk9BeVNwZUJHVThwNGNvSHJpWVVhQTV6MmZPNU0xQ2JYM05VTVNwY3VqYjZkWFVUUUFOSk1DSnhlTjJFUkxjQXNIOWl1a0U0MjRBUHZhcl9ENWQ3VlVTaXNpek56WQ?oc=5",
+              "source": "App Developer Magazine",
+              "date": "2026-12-18 19:00",
+              "description": "ChatGPT Usage Limits Merge With Codex &nbsp;&nbsp; App Developer Magazine",
+              "metric": ""
+            },
+            {
+              "title": "Can GPT-6.3 Astra guess your phone PIN from video? What the test shows",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTHRxWTQ1bjBiT3JTelk0cS1lcTF1NjJTQW1Zam9qdkQyN0dBS0RmUjBJRU1HVUZWS29BRTR5RFRzWFR1eXBsZm5zSFR2MHRUdDVEUTFmaFpKUk5xMnJsMjItTmw0VEEzeE9LYUt4ZlhhUnFPQ2dWSGpuYmZVWEk3b1djaU9Ua2UwWEM1TG9QdkdiZWM?oc=5",
+              "source": "Pasquale Pillitteri",
+              "date": "2026-12-18 15:55",
+              "description": "Can GPT-6.3 Astra guess your phone PIN from video? What the test shows &nbsp;&nbsp; Pasquale Pillitteri",
+              "metric": ""
+            }
+          ]
+        },
+        {
+          "kind": "release",
+          "label": "Releaser",
+          "items": [
+            {
+              "title": "openai/codex: 0.180.0-alpha.8",
+              "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+              "source": "GitHub release",
+              "date": "2026-12-18 22:17",
+              "description": "Release 0.180.0-alpha.8",
+              "metric": "rust-v0.180.0-alpha.8"
+            },
+            {
+              "title": "@openai/codex 0.180.0-alpha.7",
+              "url": "https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.7",
+              "source": "npm release",
+              "date": "2026-12-18 17:43",
+              "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
+              "metric": "0.180.0-alpha.7"
+            },
+            {
+              "title": "openai/codex: 0.180.0-alpha.7",
+              "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+              "source": "GitHub release",
+              "date": "2026-12-18 17:34",
+              "description": "Release 0.180.0-alpha.7",
+              "metric": "rust-v0.180.0-alpha.7"
+            },
+            {
+              "title": "@openai/codex 0.180.0-alpha.5",
+              "url": "https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.5",
+              "source": "npm release",
+              "date": "2026-12-18 04:27",
+              "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
+              "metric": "0.180.0-alpha.5"
+            },
+            {
+              "title": "openai/codex: 0.180.0-alpha.5",
+              "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+              "source": "GitHub release",
+              "date": "2026-12-18 04:19",
+              "description": "Release 0.180.0-alpha.5",
+              "metric": "rust-v0.180.0-alpha.5"
+            },
+            {
+              "title": "@openai/codex 0.180.0-alpha.4",
+              "url": "https://www.npmjs.com/package/@openai/codex/v/0.180.0-alpha.4",
+              "source": "npm release",
+              "date": "2026-12-18 04:15",
+              "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
+              "metric": "0.180.0-alpha.4"
+            }
+          ]
+        },
+        {
+          "kind": "community",
+          "label": "Nya repos, skills & plugins",
+          "items": [
+            {
+              "title": "Ngln01ennn/fck-prompt",
+              "url": "https://github.com/Ngln01ennn/fck-prompt",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-18 00:41",
+              "description": "Stop typing prompts for GPT-6.3 Astra - Codex plugin + push-to-talk voice CLI.",
+              "metric": "★ 5"
+            },
+            {
+              "title": "x0doit/claude-codex-mcp",
+              "url": "https://github.com/x0doit/claude-codex-mcp",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 21:37",
+              "description": "🎨 MCP server that gives Claude a paintbrush: connects Claude Code / Claude Desktop to the OpenAI Codex app — image generation, transparent PNG, GIF animations, second opinions. By x0doit.",
+              "metric": "★ 5"
+            },
+            {
+              "title": "gvbytes/BlueSki",
+              "url": "https://github.com/gvbytes/BlueSki",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 16:11",
+              "description": "Free, open-source macOS alternative to OpenAI's Skydive, built natively in Swift and Rust. Works with Antigravity, Codex, Claude Code, Gemini Live, Ollama, local Apple Intelligence, and more.",
+              "metric": "★ 21"
+            },
+            {
+              "title": "tswawa/chatgpt-2fa-session-manager",
+              "url": "https://github.com/tswawa/chatgpt-2fa-session-manager",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 15:13",
+              "description": "GPT自动化批量改 2FA、退出会话、账号监控、Codex 回传和 sub2api 凭证导出。",
+              "metric": "★ 4"
+            },
+            {
+              "title": "junetic/tinytoken",
+              "url": "https://github.com/junetic/tinytoken",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 08:02",
+              "description": "Mac menu bar app for Claude Code, Codex and Grok usage limits, plus search and resume for recent AI chats",
+              "metric": "★ 3"
+            },
+            {
+              "title": "farrosfr/cli-subagent",
+              "url": "https://github.com/farrosfr/cli-subagent",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 03:19",
+              "description": "Use OpenCode CLI (free models) and OpenAI Codex CLI as external subagents from Antigravity, Claude Code, Cursor, Windsurf, or Codex",
+              "metric": "★ 22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "title": "Claude",
+      "groups": [
+        {
+          "kind": "news",
+          "label": "Nyheter",
+          "items": [
+            {
+              "title": "Anthropic Offers $100M to Test AI Discoveries as Company Set to Join Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16ZnctRXNMRjRpQW5ZZFBlbUN6U1lOcG1nakNHdVBaSnN1c2dMT2tzSVE2ZlVCenlCeTdaclJrSS1UN0ZFOGZrS0U2bmtBRjlNY1hOUm5GODF4SWtJUUtlVC16SEJkQ21vNU95UkM1UFpySXVLcFZF?oc=5",
+              "source": "Newsweek",
+              "date": "2026-12-18 21:45",
+              "description": "Anthropic Offers $100M to Test AI Discoveries as Company Set to Join Nasdaq &nbsp;&nbsp; Newsweek",
+              "metric": ""
+            },
+            {
+              "title": "Claude Code is killing the Clean Code star",
+              "url": "https://news.ycombinator.com/item?id=50957745",
+              "source": "Hacker News",
+              "date": "2026-12-18 21:42",
+              "description": "",
+              "metric": "▲ 2 · 0 kommentarer"
+            },
+            {
+              "title": "$390 of job ads drew 1,153 leads in a day for Russia's army, Anthropic finds",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUxiWlE2RnNlSjl0b1V4WnlwdDU4TjU0U0w3dEY3TXRMb0lvNWlINW4xRUg1S1JjbkZlb1A4b0NFN2F4bXdSdUw5YlRhRk1heE1lU3dsQ0d1TnVVWG9Ldmw5cmdkT3pIR0FMWk1YRVVGaTNVZDkzQm5PWmhxMlZha25hTWpRMU9yWHIxRHJnaUNTLTA5Z3c?oc=5",
+              "source": "PPC Land",
+              "date": "2026-12-18 21:16",
+              "description": "$390 of job ads drew 1,153 leads in a day for Russia's army, Anthropic finds &nbsp;&nbsp; PPC Land",
+              "metric": ""
+            },
+            {
+              "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
+              "source": "TechCrunch",
+              "date": "2026-12-18 20:48",
+              "description": "Anthropic wants to pace AI development. Wall Street is betting on acceleration. &nbsp;&nbsp; TechCrunch",
+              "metric": ""
+            },
+            {
+              "title": "Claude conjectures have nothing to do with the big problems in biology",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQW82b0t3TElDVFBnYWtTNzBDOXBkWFhucEhQSWhuQVo2ZXlGY2g4Ry03SXB2VzYwZVhMbjFsczJRZWs4TWVIaVBueDVZRDI0TlIyMml4a0dmaUVteDZyWjhGak5xdHRZUzVTWVpYalZxb1FnNWV1Y3RLOUstSjhWaFEwMDgzWm5xVk9nT3hYUG1uN3dnTW1TOTI3LU01YmtjQnFyT04zQUVoRzdYbVE4UW4tSHRsNjg?oc=5",
+              "source": "New Scientist",
+              "date": "2026-12-18 20:25",
+              "description": "Claude conjectures have nothing to do with the big problems in biology &nbsp;&nbsp; New Scientist",
+              "metric": ""
+            },
+            {
+              "title": "How to Use Claude: First Chat, Files, Projects, Free Plan",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90S2JSMGI5Z2tKRVl0Ymh1S3ZTWmN5Y1RVMWc4MzBiOV9BeXBGX0x1S2ZwQm0yeGZBRVB3ZWNQQ1A4NWxZZ3ZEakVWMHA3NjFwaXBoOFk1U0k1U09mdi1Pa19R?oc=5",
+              "source": "Digital Boom",
+              "date": "2026-12-18 20:08",
+              "description": "How to Use Claude: First Chat, Files, Projects, Free Plan &nbsp;&nbsp; Digital Boom",
+              "metric": ""
+            },
+            {
+              "title": "Show HN: I built a spec language and used it to find bugs in know libraries",
+              "url": "https://github.com/laros-labs/canon",
+              "source": "Hacker News",
+              "date": "2026-12-18 19:55",
+              "description": "",
+              "metric": "▲ 1 · 0 kommentarer"
+            },
+            {
+              "title": "Anthropic deploys fix for elevated error rates in Claude Mythos 5.2 and Claude Fable 5.2",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43NDhtVDlKNzh4RTRnNTBQaEthSThBNU11Y3VfYTh3MnlfRFhOMzNuVjlxbWhERVNsU09adXZJb1M2UGhnay1obHJ0eGJxSGxtbGt5RFhNRUdOR3NlcVF6MXB5X2VjQWkwS0JIemltQ05LTDlvYXRv?oc=5",
+              "source": "Crypto Briefing",
+              "date": "2026-12-18 19:45",
+              "description": "Anthropic deploys fix for elevated error rates in Claude Mythos 5.2 and Claude Fable 5.2 &nbsp;&nbsp; Crypto Briefing",
+              "metric": ""
+            }
+          ]
+        },
+        {
+          "kind": "release",
+          "label": "Releaser",
+          "items": [
+            {
+              "title": "anthropics/claude-code v2.1.353",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+              "source": "GitHub release",
+              "date": "2026-12-18 20:34",
+              "description": "## What's changed - Skills from MCP servers are now generally available - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn - Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt - Added imag",
+              "metric": "v2.1.353"
+            },
+            {
+              "title": "@anthropic-ai/claude-code 2.1.353",
+              "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.353",
+              "source": "npm release",
+              "date": "2026-12-18 17:37",
+              "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
+              "metric": "2.1.353"
+            },
+            {
+              "title": "anthropics/claude-code v2.1.352",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+              "source": "GitHub release",
+              "date": "2026-12-17 18:35",
+              "description": "## What's changed - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request - Added support in settings files for deny and ask rules on one parameter of an MCP tool, s",
+              "metric": "v2.1.352"
+            },
+            {
+              "title": "@anthropic-ai/claude-code 2.1.352",
+              "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.352",
+              "source": "npm release",
+              "date": "2026-12-17 15:32",
+              "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
+              "metric": "2.1.352"
+            },
+            {
+              "title": "anthropics/claude-code v2.1.351",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+              "source": "GitHub release",
+              "date": "2026-12-16 23:15",
+              "description": "## What's changed - Bug fixes and reliability improvements",
+              "metric": "v2.1.351"
+            },
+            {
+              "title": "@anthropic-ai/claude-code 2.1.351",
+              "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.351",
+              "source": "npm release",
+              "date": "2026-12-16 22:48",
+              "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
+              "metric": "2.1.351"
+            }
+          ]
+        },
+        {
+          "kind": "community",
+          "label": "Nya repos, skills & plugins",
+          "items": [
+            {
+              "title": "theveldtstudio/claude-toolbox",
+              "url": "https://github.com/theveldtstudio/claude-toolbox",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-18 09:22",
+              "description": "The /toolbox panel for Claude Code: skills, plugins and connectors with per-project switches",
+              "metric": "★ 4"
+            },
+            {
+              "title": "BingGuanqi/speak-human",
+              "url": "https://github.com/BingGuanqi/speak-human",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-18 07:06",
+              "description": "把 AI 和开发者的技术回复讲成人话，分清事实、推测和下一步。Agent Skill & plugins for Codex, Claude Code, DSH and Open Mirror.",
+              "metric": "★ 2"
+            },
+            {
+              "title": "rhsiun/xqc-mode",
+              "url": "https://github.com/rhsiun/xqc-mode",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-18 05:15",
+              "description": "Prompt like xQc: rewrite prompts in his vibe-coding style (swarm it, zerg it, make no mistakes) and run them right in the chat. Claude Code / Codex / Kiro plugin, agent skill, MCP server, CLI.",
+              "metric": "★ 2"
+            },
+            {
+              "title": "CoryFishi/agent-skills",
+              "url": "https://github.com/CoryFishi/agent-skills",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 23:54",
+              "description": "Personal agent skills (Claude Code plugin)",
+              "metric": "★ 1"
+            },
+            {
+              "title": "itvi-1234/my-claude-setup",
+              "url": "https://github.com/itvi-1234/my-claude-setup",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 09:09",
+              "description": "My Claude Code setup: rules, skills and plugins, with a one-command install script.",
+              "metric": "★ 9"
+            },
+            {
+              "title": "OnFinality-io/agent-plugins",
+              "url": "https://github.com/OnFinality-io/agent-plugins",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 03:55",
+              "description": "OnFinality Web3 skills for Claude Code, Codex and other AI coding agents. Configure blockchain RPC endpoints, query EVM, Solana and Bittensor, and troubleshoot RPC errors.",
+              "metric": "★ 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grok",
+      "title": "Grok",
+      "groups": [
+        {
+          "kind": "news",
+          "label": "Nyheter",
+          "items": [
+            {
+              "title": "Grok Build Gets Cloud Macs to Build and Test iPhone Apps",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JeWZVaUxXT2FGSGRtT3NYZmJUMVZuV0U2LXdzMDlzcGkzZXpZVC1xZVVaMHhZWFE1QkZPSDlDei1temw0b3pDUFRhYkJKR3FTcm55aGUtdXJna282SDZRcE9na3dyeWRiaFZUYmxqTkRLa2VocUxNcGxrUDNib1E?oc=5",
+              "source": "Tesla North",
+              "date": "2026-12-18 20:25",
+              "description": "Grok Build Gets Cloud Macs to Build and Test iPhone Apps &nbsp;&nbsp; Tesla North",
+              "metric": ""
+            },
+            {
+              "title": "Robinhood lets Elon Musk's Grok trade for customers with human approval switched off",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbmRJRmk3VnpENnEycTNyLXJkaGdLNV9tVTBpNTdsWDdhT3FJMXh2bVpUOWxiU1VWME5ockZ0bHZUWXluT2luR0tEVWhqQmVxYXFuWUdlc1g4ZDdCX0dpUWFocGZMNzM3U05GTE5jOHFaekRKQ3ZGeW1VTTlNVWpOWUZKX3VFZmEzejhLZ185WWM3RkV2ZHd6NFhQTFJxSmhETTZFYU92bmZrWkFmLTJJMw?oc=5",
+              "source": "Startup Fortune",
+              "date": "2026-12-18 19:36",
+              "description": "Robinhood lets Elon Musk's Grok trade for customers with human approval switched off &nbsp;&nbsp; Startup Fortune",
+              "metric": ""
+            },
+            {
+              "title": "Robinhood opens stock, options, and crypto trading inside ChatGPT, Muse, and Grok Bot",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMk1ibnJsc055dGtldmo0bmVQMFNQMzQ4bzNyN0tyUG1GeWxqZHhXYWl4VUx3cmRyaENlSmlvaHFlS0lXVFprR3F2QXJ5c2VkZzh3alpLc0JwUXhTZmRJcXFvRzVRQzZ1d2pjUDZ6MXQwU3BPc2IyOE1yZjJtSkljRFBLSUU3U0k0c1NMM09HdVN2ZHhJY0NaVFM2ZGtDUGg0SFhBbQ?oc=5",
+              "source": "MLQ.ai",
+              "date": "2026-12-18 19:36",
+              "description": "Robinhood opens stock, options, and crypto trading inside ChatGPT, Muse, and Grok Bot &nbsp;&nbsp; MLQ.ai",
+              "metric": ""
+            },
+            {
+              "title": "Robinhood users trading with Grok AI can opt out of human controls",
+              "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+              "source": "Hacker News",
+              "date": "2026-12-18 19:34",
+              "description": "",
+              "metric": "▲ 4 · 0 kommentarer"
+            },
+            {
+              "title": "Grok 4.8 Ships Next Week, Grok 4.9 in 3-4 Weeks",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVpBQVdidS1ST1hDck4ycE9qTkQyVzdiakVfVDk4NzBKenZYRWpfUHBVckk0ZDdySGpHWkdlaUxoV0ZSNkhBTDJnMzJ5Q0R5WjRfRmEwcGMtN2lGYkJEdTE1RmhvLU5JZFlqazFkT2xmMmtoM0VrUFlJcFhWVnQ5c3dPRHg?oc=5",
+              "source": "shattered.io",
+              "date": "2026-12-18 17:03",
+              "description": "Grok 4.8 Ships Next Week, Grok 4.9 in 3-4 Weeks &nbsp;&nbsp; shattered.io",
+              "metric": ""
+            },
+            {
+              "title": "Family Sues xAI, SpaceX, Elon Musk, and Jimmy Ba in Texas Federal Court After Grok Allegedly Fueled Gambling Debt and Supplied Suicide Instructions",
+              "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOYzl2TlZaTDM3cUJiaEdxLVB1TURqTmNCVl9MenBfWGw5enNJQ2dZXzRYS2t3MV9KdG5wNHdMRjhDbi1VSmRvdmJxRTBkdTVYRV9qUVVYUDg2QzRjeGhteV9FZzJ4ejZ6TDdPTUMyNHpTaHQ5dXVJTFdHSnl4ZFhMR1EwX3ZwZVpTZ2N6aFZ1alpJalEtNkZ4b0E3VGRWa3c1THk4TnFiS1hmTlhMSFJXSG5NekdyeXlIcmpJMlQ1Y0liNV9oY3lLeDJtd1NwQWRSU2l4SWFLb3M2YlI1R3VIUUVyQlJfa3EtREdHdTR1TjNmdlU2YjdzeTRlSzBzN29GVFcyaG5nYWszdDVoWmk1cjg2ck95X1JaeVAzQlpnamRXUVdLenpiUkFIdTZxN3Q2U3c?oc=5",
+              "source": "NewsBreak: Local News & Alerts",
+              "date": "2026-12-18 16:20",
+              "description": "Family Sues xAI, SpaceX, Elon Musk, and Jimmy Ba in Texas Federal Court After Grok Allegedly Fueled Gambling Debt and Supplied Suicide Instructions &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+              "metric": ""
+            },
+            {
+              "title": "Family Sues xAI, SpaceX, Elon Musk, and Jimmy Ba in Texas Federal Court After Grok Allegedly Fueled Gambling Debt and Supplied Suicide Instructions",
+              "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQX19MYmgtXzJCZ2lUbDJXR1NqRy1Ka3BROWtPTnFVWVRBZkpDczkwVGJ1N2YtRU5nNDQ0LUFzVDBlQldCVERvaDl4Q3hwTXBzdWpOMlhDY3RfOXRWV040eUVreEd1U1c3T0lzWXRaZ2RMUWczXzZLUDdjSGVsd1c0UHlqSE00YjR2WHBfNDRya3k0TXN6RW5mZm01cktoTm1tQU9aR0dVRmZqSnBkSmE4UG02ZlVTb1dLMVoxMVVpNlJQN1B2NUJtb1BneVJ6dVVQOUFhblM4RTJ3M0VFcWE3UXJYNEFWdG9PdUFibWwweVZYQ0l6NUxreHdXWVZ3RGhFbWhR?oc=5",
+              "source": "Gadget Review",
+              "date": "2026-12-18 16:19",
+              "description": "Family Sues xAI, SpaceX, Elon Musk, and Jimmy Ba in Texas Federal Court After Grok Allegedly Fueled Gambling Debt and Supplied Suicide Instructions &nbsp;&nbsp; Gadget Review",
+              "metric": ""
+            },
+            {
+              "title": "Musk's xAI sued after Grok allegedly gave gambling and suicide advice",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzdVd1d3c3FXTjAzTVhDV3ZWa2Z4MGR3dllBTVRKd0FoZ1cyNGxjWFdKN2NWZnZuazMtam5VWGQwMzdCVUhSYU9qcFMwbFJnN1A5ZWMza19PdVcyS2tfd1BfU0VHTEFyUlJ1Nm1TU1JzVk1JczdINHNTZnVpOW13am1sZkIxT3ZFdmpZYWpMclp0Z3ZFblJ3b0xIR2JRRHljdGlHQXln?oc=5",
+              "source": "Dealroom",
+              "date": "2026-12-18 15:42",
+              "description": "Musk's xAI sued after Grok allegedly gave gambling and suicide advice &nbsp;&nbsp; Dealroom",
+              "metric": ""
+            }
+          ]
+        },
+        {
+          "kind": "release",
+          "label": "Releaser",
+          "items": []
+        },
+        {
+          "kind": "community",
+          "label": "Nya repos, skills & plugins",
+          "items": [
+            {
+              "title": "jbailey5511/grok-agent-starter",
+              "url": "https://github.com/jbailey5511/grok-agent-starter",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-18 21:48",
+              "description": "Python starter for a tool-using agent on the xAI Grok API: chat loop, tool calling, streaming, mocked tests",
+              "metric": "★ 0"
+            },
+            {
+              "title": "Ryan-Yai/grok-agent-arena",
+              "url": "https://github.com/Ryan-Yai/grok-agent-arena",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-18 05:41",
+              "description": "Compare OpenAI-compatible models (incl. Grok via xAI) on agent tasks; route by quality, cost and latency. Offline demo, no API key needed.",
+              "metric": "★ 0"
+            },
+            {
+              "title": "luisviera6-BT/grok-realtor-video-studio",
+              "url": "https://github.com/luisviera6-BT/grok-realtor-video-studio",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-18 00:26",
+              "description": "Bilingual (EN/ES) vertical 9:16 real-estate video studio that runs in the browser, with optional Grok (xAI) API copywriting",
+              "metric": "★ 0"
+            },
+            {
+              "title": "bilias20232022-star/Tapewright",
+              "url": "https://github.com/bilias20232022-star/Tapewright",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 19:50",
+              "description": "Tapewright: Deterministic record-and-replay testing for Grok AI agents, enabling reproducible, offline tests with request validation and tool-call verification.",
+              "metric": "★ 1"
+            },
+            {
+              "title": "M-Sudheer18/rag-with-grok-ai",
+              "url": "https://github.com/M-Sudheer18/rag-with-grok-ai",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 15:55",
+              "description": "Chat with PDF documents using Retrieval-Augmented Generation with xAI Grok, LangChain, FAISS and Hugging Face embeddings.",
+              "metric": "★ 0"
+            },
+            {
+              "title": "vmdv2fg2rr-ai/meine-grok-ki",
+              "url": "https://github.com/vmdv2fg2rr-ai/meine-grok-ki",
+              "source": "GitHub nytt repo",
+              "date": "2026-12-17 10:58",
+              "description": "Eine KI im Stil von Grok (xAI) – System-Prompt + fertiger Chatbot-Code",
+              "metric": "★ 0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
